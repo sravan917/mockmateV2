@@ -1,0 +1,8 @@
+{
+  "name": "trail of mockmate",
+  "description": "A privacy-first, brutal, and data-driven mock interview evaluation system designed for college placement preparation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MockMate - Brutal Interview Prep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // --- ENVIRONMENT CONFIGURATION ---
+      // We initialize the process object here to prevent runtime errors.
+      // The API_KEY should be injected securely by your deployment platform 
+      // (e.g., Netlify Snippet Injection) and NOT hardcoded in this file.
+      
+      window.process = window.process || {};
+      window.process.env = window.process.env || {};
+    </script>
+    <style>
+      :root {
+        --tomato: #f06543;
+        --platinum: #e8e9eb;
+        --soft-linen: #e0dfd5;
+        --gunmetal: #313638;
+        --sandy-brown: #f09d51;
+      }
+
+      body {
+        background-color: #313638; /* Gunmetal */
+        color: #e8e9eb; /* Platinum */
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      
+      /* Skeuomorphic Noise Texture */
+      .bg-noise {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+      }
+
+      /* Custom Scrollbar - "Recessed Track" */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #25292b; 
+        box-shadow: inset 1px 0 5px rgba(0,0,0,0.5);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: linear-gradient(to right, #e0dfd5, #b0afa5); /* Soft Linen Gradient */
+        border: 2px solid #313638;
+        border-radius: 6px;
+        box-shadow: inset 1px 1px 0 rgba(255,255,255,0.4);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient(to right, #f09d51, #d08040); /* Sandy Brown on hover */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.292.0",
+    "recharts": "https://esm.sh/recharts@^2.12.0",
+    "pdfjs-dist": "https://esm.sh/pdfjs-dist@3.11.174"
+  }
+}
+</script>
+</head>
+  <body class="bg-noise min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>
